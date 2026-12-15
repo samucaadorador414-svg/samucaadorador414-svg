@@ -1,16 +1,15 @@
-## Hi there 👋
+# Samuel Silva Carvalho
 
-<!--
-**samucaadorador414-svg/samucaadorador414-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Moro em Pirapora/MG. Tenho experiência com atendimento ao cliente, estoque, reposição e logística em supermercado e armazém.
 
-Here are some ideas to get you started:
+Também gosto de tecnologia: configuro celular Android, roteador e rede Wi-Fi, e resolvo problemas nos meus aparelhos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiência
+- Auxiliar de Frios e Laticínios — Supermercado Bahamas
+- Auxiliar de Depósito — Supporte Armazenagem
+- Ajudante de Armazém — BRF
+- Promotor de Vendas — Nonna Recursos Humanos
+
+## Contato
+- WhatsApp: (38) 98404-8761
+- Email: samucaadorador414@gmail.com
